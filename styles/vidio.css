@@ -1,0 +1,174 @@
+            .vidio-preview{
+                background-color: white;
+                border-radius:10px;
+                overflow:hidden;
+            }
+
+            .vidio-link{
+                text-decoration: none;
+                color:inherit;
+                display:inline-block;
+                width:100%;
+            }
+           
+            .thumbnail-row{
+                position:relative;
+                
+            }
+        
+            .vidio-box{
+                width:100%;
+                display: block;
+                margin-bottom:10px;
+                
+                
+            }
+            .time{
+                background-color: black;
+                font-family:Roboto,Arial;
+                font-weight:500px;
+                font-size: 16px;
+                padding-left:2px;
+                padding-right: 2px;
+                padding-bottom:2px;
+                padding-top:2px;
+                border-radius:2px;
+                color:white;
+                position: absolute;
+                bottom:20px;
+                right:6px;
+                
+
+            } .thumbnail-row{
+                position:relative;
+            }
+        
+            .vidio-box{
+                width:100%;
+                display: block;
+                margin-bottom:10px;
+
+                
+            }
+            .time{
+                background-color: rgb(255, 255, 255);
+                opacity:0.7;
+                font-family:Roboto,Arial;
+              
+                font-weight:500px;
+                font-size: 16px;
+                padding-left:2px;
+                padding-right: 3px;
+                padding-bottom:2px;
+                padding-top:2px;
+                border-radius:4px;
+                color:rgb(0, 0, 0);
+                position: absolute;
+                bottom:10px;
+                right:6px;
+                
+
+            }
+
+            .profile-info-Grid{
+                display:grid;
+               
+                grid-template-columns:50px 1fr;
+            }
+
+        
+             .profile-box{
+                vertical-align:top;
+                
+                
+            }
+              
+
+            .info-box{  
+            
+            }
+
+            .Description{
+                
+                font-weight:500;
+                font-size:15px;
+                line-height:23px;
+                margin-top:0;
+                margin-bottom:10px;
+            }
+                               
+
+            .Name,.views{
+                color:rgb(96, 96, 96);
+                font-size:13px;
+                margin-top:0;
+                
+            }
+
+            .Name{
+                margin-bottom: 4px;
+            }
+
+            .vidio-grid{
+            display:grid;
+            grid-template-columns:1fr 1fr 1fr 1fr  ;
+            row-gap: 20px;
+            column-gap:20px;
+            padding-right:20px;
+            max-width: none;
+            }
+
+
+            
+
+            .profile-info-Grid{
+                display:grid;
+               
+                grid-template-columns:50px 1fr;
+            }
+
+        
+             .profile-box{
+                vertical-align:top;
+                margin-left:10px;
+                
+                
+            }
+               .profile-picture{
+                width: 35px;
+                border-radius:30px;
+
+                
+            }
+        
+
+            .info-box{  
+            
+            }
+
+            .Description{
+                
+                font-weight:500;
+                font-size:15px;
+                line-height:23px;
+                margin-top:0;
+                margin-bottom:10px;
+            }
+                               
+
+            .Name,.views{
+                color:rgb(96, 96, 96);
+                font-size:13px;
+                margin-top:0;
+                
+            }
+
+            .Name{
+                margin-bottom: 4px;
+            }
+
+           
+         
+}
+
+            
